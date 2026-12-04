@@ -1,6 +1,6 @@
 # DC Variable Voltage Source
 
-**Analog-circuit design project for a controllable DC output supply, documented through simulation and circuit schematics.**
+**Undergraduate analog-electronics project: design and construction of an adjustable-output DC power supply, with Proteus simulation and circuit documentation.**
 
 The project focuses on the basic design of a variable DC power source and the role of rectification, regulation and controlled output voltage in practical power-supply circuits.
 
@@ -31,3 +31,5 @@ The project focuses on the basic design of a variable DC power source and the ro
 `Analog Electronics` · `Power Supply Design` · `Circuit Simulation` · `Proteus`
 
 This is an undergraduate engineering project and complements my broader circuit-design and hardware-design background.
+
+[Academic Website](https://aryanaditta.github.io/academic/) · [Selected Engineering Projects](https://aryanaditta.github.io/academic/projects.html)
